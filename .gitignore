@@ -10,4 +10,6 @@ model/
 search.py
 *.pkl
 *.pt
+*.docx
+/report/
 .vscode/
